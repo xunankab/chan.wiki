@@ -112,3 +112,11 @@ build succeeded.
 
 The HTML pages are in build.
 ```
+
+```sh
+user@workstation:~/baal$ ls
+baal  build  README.md  setup.py  source
+user@workstation:~/baal$ rm -rf build/
+user@workstation:~/baal$ mkdir doc
+user@workstation:~/baal$ mv source/ doc/
+```
