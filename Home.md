@@ -1,8 +1,29 @@
+# Ba'al
+
 Welcome to the Ba'al wiki!
 
-# Documentation
+## Install 
 
-## Sphynx
+### Prerequisites
+
+Debian/Ubuntu/Rasbian:
+
+```sh
+sudo apt-get install python-gst-1.0 \
+    gir1.2-gstreamer-1.0 gir1.2-gst-plugins-base-1.0 \
+    gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly \
+    gstreamer1.0-tools
+```
+
+Redhat/Centos/Fedora:
+
+```sh
+sudo yum install -y python-gstreamer1 gstreamer1-plugins-good \
+    gstreamer1-plugins-ugly
+```
+## Documentation
+
+### Sphynx
 
 - [Documenting Your Project Using Sphinx](https://pythonhosted.org/an_example_pypi_project/sphinx.html)
 
