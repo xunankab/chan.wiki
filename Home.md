@@ -82,3 +82,33 @@ source files. Use the sphinx-build command to build the docs, like so:
    sphinx-build -b builder ./source ./build
 where "builder" is one of the supported builders, e.g. html, latex or linkcheck.
 ```
+
+```sh
+user@workstation:~/baal$ sphinx-build -b html ./source ./build
+```
+
+```sh
+Running Sphinx v1.8.2
+loading intersphinx inventory from https://docs.python.org/objects.inv...
+intersphinx inventory has moved: https://docs.python.org/objects.inv -> https://docs.python.org/3/objects.inv
+building [mo]: targets for 0 po files that are out of date
+building [html]: targets for 1 source files that are out of date
+updating environment: 1 added, 0 changed, 0 removed
+reading sources... [100%] index
+
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... done
+preparing documents... done
+writing output... [100%] index
+
+generating indices... genindex
+writing additional pages... search
+copying static files... done
+copying extra files... done
+dumping search index in English (code: en) ... done
+dumping object inventory... done
+build succeeded.
+
+The HTML pages are in build.
+```
