@@ -6,6 +6,14 @@ Welcome to the Ba'al wiki!
 
 ### Prerequisites
 
+#### Raspberry Pi
+
+WiFi
+
+```
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
 Debian/Ubuntu/Rasbian:
 
 ```sh
