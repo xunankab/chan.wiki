@@ -1,6 +1,6 @@
-# Ba'al
+# Chan
 
-Welcome to the Ba'al wiki!
+Welcome to the Chan wiki!
 
 ## Install 
 
@@ -14,7 +14,7 @@ WiFi
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-Debian/Ubuntu/Rasbian:
+Debian/Ubuntu/Raspbian:
 
 ```sh
 sudo apt-get install python-gst-1.0 \
